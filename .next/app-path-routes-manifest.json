@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/auth/route": "/api/auth",
+  "/api/orders/route": "/api/orders",
+  "/api/payments/route": "/api/payments",
+  "/api/products/route": "/api/products",
+  "/favicon.ico/route": "/favicon.ico",
+  "/(shop)/cart/page": "/cart",
+  "/(shop)/catalog/category/[slug]/page": "/catalog/category/[slug]",
+  "/(auth)/forgot-password/page": "/forgot-password",
+  "/(auth)/login/page": "/login",
+  "/(shop)/catalog/page": "/catalog",
+  "/(shop)/wishlist/page": "/wishlist",
+  "/contact/page": "/contact",
+  "/about/page": "/about",
+  "/(shop)/catalog/[id]/page": "/catalog/[id]",
+  "/page": "/",
+  "/(shop)/checkout/page": "/checkout",
+  "/(auth)/register/page": "/register"
+}
